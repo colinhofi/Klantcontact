@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "API/Submit.js",
+      "use": "@vercel/node"
+    }
+  ]
+}
